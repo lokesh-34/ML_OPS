@@ -1,0 +1,9 @@
+dvc
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+PyYAML
+xgboost
+nltk
